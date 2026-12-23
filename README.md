@@ -16,6 +16,23 @@ Notesnook is our **proof** that privacy does _not_ (always) have to come at the 
 
 This repository contains all the code required to build & use the Notesnook web, desktop & mobile clients. If you are looking for a full feature list or screenshots, please check the [website](https://notesnook.com/).
 
+## Run the web client from this fork
+
+Fork of [streetwriters/notesnook](https://github.com/streetwriters/notesnook) · [Upstream website](https://notesnook.com/)
+
+Use Git, Node.js and npm. Start in the monorepo root so the install step can prepare the shared packages.
+
+```sh
+git clone https://github.com/afreenpoly/notesnook.git
+cd notesnook
+npm install
+npm run start:web
+```
+
+Open the local URL printed by the development server. Use `npm run build:web` to build the web client or `npm run test:core` for the shared core tests. The web command starts the client only. Account and sync services are separate.
+
+See the build guides for [web](apps/web/README.md), [desktop](apps/desktop/README.md) and [mobile](apps/mobile/README.md). The project information and support links below belong to upstream Notesnook.
+
 ## Developer guide
 
 ### Technologies & languages
